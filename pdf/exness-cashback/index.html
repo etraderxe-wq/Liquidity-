@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>EMULLAX Cashback 60%</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #00051A; }
+body { font-family: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif; color: #FCFCFC; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page {
+  width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always;
+  padding: 16mm 16mm 0;
+  background: radial-gradient(ellipse 80% 38% at 0% 100%,#93F9FF 0%,rgba(87,161,239,.85) 38%,rgba(61,126,225,0) 75%),linear-gradient(172deg,#00051A 0%,#00051A 30%,#08163D 50%,#1F4590 72%,#3D7EE1 100%);
+  display: flex; flex-direction: column;
+}
+.page:last-child { page-break-after: auto; }
+.logo { height: 17mm; display: block; margin: 0 auto 8mm; }
+h1, h2, h3 { font-family: 'Tajawal'; font-weight: 800; line-height: 1.25; }
+.kicker { font-family: 'Michroma'; font-size: 9pt; letter-spacing: .25em; color: #93F9FF; text-align: center; direction: ltr; margin-bottom: 3mm; }
+.card { background: rgba(0,5,26,.82); border: 1px solid rgba(147,249,255,.25); border-radius: 24px; padding: 7mm 8mm; }
+.cy { color: #93F9FF; }
+.lb { color: #57A1EF; }
+.num { font-family: 'Michroma'; direction: ltr; unicode-bidi: isolate; }
+.foot {
+  position: absolute; left: 16mm; right: 16mm; bottom: 9mm; display: flex; justify-content: space-between; align-items: center;
+  font-size: 9pt; color: rgba(252,252,252,.9);
+}
+.foot .tag { font-family: 'Michroma'; font-size: 7.5pt; letter-spacing: .12em; direction: ltr; }
+.foot .pg { font-family: 'Michroma'; font-size: 8pt; opacity: .7; }
+
+/* page 1 */
+.hero { text-align: center; margin-top: 6mm; }
+.hero .big { font-size: 64pt; line-height: 1.05; }
+.hero .big .pc { font-family: "Tajawal"; font-weight: 800; font-size: 54pt; margin-left: 2mm; }
+.hero .big .pct { direction: ltr; unicode-bidi: isolate; display: inline-block;  font-family: 'Michroma'; font-weight: 400; font-size: 58pt; color: #93F9FF; text-shadow: 0 0 28px rgba(147,249,255,.55); }
+.hero .sub { font-family: 'Tajawal'; font-weight: 700; font-size: 19pt; margin-top: 6mm; line-height: 1.6; }
+.p1cards { margin-top: 12mm; display: flex; flex-direction: column; gap: 6mm; }
+.card h3 { font-size: 16pt; margin-bottom: 3mm; }
+.card p { font-size: 12.5pt; line-height: 1.8; }
+.example { display: flex; align-items: center; justify-content: space-around; text-align: center; }
+.example .v { font-family: 'Michroma'; font-size: 30pt; direction: ltr; margin-bottom: 2mm; }
+.example .l { font-size: 11.5pt; opacity: .9; }
+.example .arrow { font-size: 28pt; color: #57A1EF; }
+.note { font-size: 10.5pt; text-align: center; margin-top: 7mm; opacity: .92; }
+
+/* page 2 */
+.ptitle { text-align: center; font-size: 25pt; margin-bottom: 2mm; }
+.psub { text-align: center; font-size: 12pt; opacity: .85; margin-bottom: 7mm; }
+.steps { position: relative; padding-right: 2mm; }
+.steps::before { content: ""; position: absolute; right: 7.5mm; top: 4mm; bottom: 4mm; width: 2px; background: linear-gradient(#93F9FF, rgba(87,161,239,.2)); }
+.step { display: flex; gap: 5mm; align-items: flex-start; margin-bottom: 4.2mm; position: relative; }
+.dot { flex: 0 0 11mm; height: 11mm; border-radius: 50%; background: #00051A; border: 2px solid #93F9FF; color: #93F9FF; display: flex; align-items: center; justify-content: center; font-family: 'Michroma'; font-size: 11pt; box-shadow: 0 0 12px rgba(147,249,255,.45); }
+.step .t { font-size: 12.5pt; line-height: 1.7; padding-top: 1.6mm; flex: 1; }
+.step b, .card b { font-family: 'Tajawal'; font-weight: 800; color: #93F9FF; }
+.form { margin-top: 2.5mm; background: rgba(0,5,26,.82); border: 1px solid rgba(147,249,255,.25); border-radius: 18px; padding: 4mm 5mm; font-size: 11pt; line-height: 1.75; }
+.form .row { display: flex; gap: 3mm; }
+.form .row + .row { border-top: 1px dashed rgba(147,249,255,.18); margin-top: 1.5mm; padding-top: 1.5mm; }
+.form .k { flex: 0 0 52mm; opacity: .8; }
+.form .v { flex: 1; }
+.opt { font-size: 9pt; opacity: .7; }
+.ltr { direction: ltr; unicode-bidi: isolate; font-family: 'IBM Plex Sans Arabic'; }
+.clock { display: flex; gap: 5mm; align-items: flex-start; margin-top: 3mm; padding: 5mm 7mm; }
+.clock svg { flex: 0 0 13mm; }
+.clock ul { list-style: none; font-size: 11.5pt; line-height: 1.8; }
+.clock li::before { content: "•"; color: #93F9FF; margin-left: 2mm; }
+
+/* page 3 */
+.cta { text-align: center; padding: 10mm 8mm; margin-top: 4mm; }
+.btn { display: inline-block; text-decoration: none; background: linear-gradient(90deg,#3977D5,#57A1EF); color: #FCFCFC; font-family: 'Tajawal'; font-weight: 800; font-size: 19pt; padding: 4.5mm 14mm; border-radius: 999px; box-shadow: 0 0 26px rgba(147,249,255,.45); border: 1.5px solid #93F9FF; }
+.url { display: block; margin-top: 6mm; direction: ltr; font-family: 'IBM Plex Sans Arabic'; font-size: 10.5pt; color: #93F9FF; word-break: break-all; text-decoration: none; }
+.flow { display: flex; justify-content: space-between; gap: 3mm; margin-top: 9mm; }
+.flow .f { flex: 1; text-align: center; padding: 6mm 3mm; }
+.flow .f .n { font-family: 'Michroma'; color: #93F9FF; font-size: 16pt; margin-bottom: 3mm; }
+.flow .f .x { font-family: 'Tajawal'; font-weight: 700; font-size: 13pt; line-height: 1.5; }
+.dm { margin-top: 9mm; text-align: center; padding: 8mm; }
+.dm .q { font-family: 'Tajawal'; font-weight: 800; font-size: 18pt; line-height: 1.6; }
+.dm .h { font-family: 'Michroma'; direction: ltr; color: #93F9FF; font-size: 15pt; margin-top: 3mm; }
+
+/* page 4 */
+.faq { display: flex; flex-direction: column; gap: 4.5mm; }
+.faq .card { padding: 5.5mm 7mm; }
+.faq h3 { font-size: 14.5pt; margin-bottom: 1.5mm; color: #93F9FF; }
+.faq p { font-size: 12pt; line-height: 1.75; }
+.warn { margin-top: 6mm; border: 1px solid rgba(147,249,255,.45); background: rgba(0,5,26,.9); }
+.warn h3 { font-size: 12.5pt; margin-bottom: 2mm; }
+.warn p { font-size: 10pt; line-height: 1.85; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page">
+  <img class="logo" src="../../brand/logo-gradient.png" alt="EMULLAX">
+  <div class="kicker">EXNESS · CASHBACK</div>
+  <div class="hero">
+    <h1 class="big">كاش باك <span class="pct">60<span class="pc">%</span></span></h1>
+    <p class="sub">لأنك تحت وكالتي ووثقت فيني…<br><span class="cy">تستاهل تستفيد معاي.</span></p>
+  </div>
+  <div class="p1cards">
+    <div class="card">
+      <h3>كيف يشتغل؟</h3>
+      <p>الكاش باك = <b>60%</b> من عمولة الشريك اللي توصلني من تداولاتك المؤهّلة.</p>
+    </div>
+    <div class="card">
+      <h3>مثال</h3>
+      <div class="example">
+        <div><div class="v">$10</div><div class="l">عمولة الشريك</div></div>
+        <div class="arrow">←</div>
+        <div><div class="v cy">$6</div><div class="l">كاش باك لك</div></div>
+      </div>
+    </div>
+  </div>
+  <p class="note">النسبة من عمولة الشريك، مو من إيداعك ولا رأس مالك ولا أرباحك.</p>
+  <div class="foot"><span class="ltr">@emullax</span><span class="pg">01</span><span class="tag">EMULLAX | TRADE WITH DISCIPLINE.</span></div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <img class="logo" src="../../brand/logo-gradient.png" alt="EMULLAX">
+  <div class="kicker">TRANSFER · STEP BY STEP</div>
+  <h2 class="ptitle">عندك حساب Exness؟ انقله لوكالتي</h2>
+  <p class="psub">خطوة بخطوة من داخل حسابك</p>
+  <div class="steps">
+    <div class="step"><div class="dot">1</div><div class="t">ادخل حسابك في <b class="ltr">my.exness.com</b> وافتح <b>المساعد (الدردشة)</b>.</div></div>
+    <div class="step"><div class="dot">2</div><div class="t">اكتب: <b>نقل الوكالة</b></div></div>
+    <div class="step"><div class="dot">3</div><div class="t">المساعد بيعطيك <b>رابط النموذج</b>. افتحه وأنت داخل على الحساب الصحيح.</div></div>
+    <div class="step"><div class="dot">4</div><div class="t">عبّي النموذج:
+      <div class="form">
+        <div class="row"><span class="k">اختر سبباً لتغيير الشريك</span><span class="v"><b>سبب آخر</b></span></div>
+        <div class="row"><span class="k">رابط الشريك الجديد أو رقم حساب محفظته</span><span class="v">حط رابطي (صفحة 3)</span></div>
+        <div class="row"><span class="k">أين وجدت شريكك الجديد؟ <span class="opt">(اختياري)</span></span><span class="v ltr">instagram.com/emullax</span></div>
+        <div class="row"><span class="k">اترك تعليقاً <span class="opt">(اختياري)</span></span><span class="v">—</span></div>
+      </div>
+    </div></div>
+    <div class="step"><div class="dot">5</div><div class="t">اضغط <b>إرسال</b>.</div></div>
+    <div class="step"><div class="dot">6</div><div class="t">أكّد الطلب بالرمز اللي يوصلك على وسيلة الأمان (SMS / تطبيق).</div></div>
+    <div class="step"><div class="dot">7</div><div class="t">اضغط <b>متابعة</b>.</div></div>
+  </div>
+  <div class="card clock">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#93F9FF" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2.2"/></svg>
+    <ul>
+      <li>الطلب يتعالج خلال <b><span class="num">3</span> أيام عمل</b>، وتقدر تتابع حالته من نفس الرابط (تبويب «سِجل الطلب»).</li>
+      <li>رابط النموذج خاص بحسابك وصالح <b><span class="num">7</span> أيام</b> فقط.</li>
+    </ul>
+  </div>
+  <div class="foot"><span class="ltr">@emullax</span><span class="pg">02</span><span class="tag">EMULLAX | TRADE WITH DISCIPLINE.</span></div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <img class="logo" src="../../brand/logo-gradient.png" alt="EMULLAX">
+  <div class="kicker">NEW ACCOUNT</div>
+  <h2 class="ptitle">ما عندك حساب؟ سجّل من رابطي</h2>
+  <div class="card cta">
+    <a class="btn" href="https://www.exnesspromo.com/ar/fx-spreads/?partner_id=strwq12oaw">سجّل الحين</a>
+    <a class="url" href="https://www.exnesspromo.com/ar/fx-spreads/?partner_id=strwq12oaw">https://www.exnesspromo.com/ar/fx-spreads/?partner_id=strwq12oaw</a>
+  </div>
+  <div class="flow">
+    <div class="card f"><div class="n">01</div><div class="x">سجّل<br>من الرابط</div></div>
+    <div class="card f"><div class="n">02</div><div class="x">وثّق<br>حسابك</div></div>
+    <div class="card f"><div class="n">03</div><div class="x">تداول<br>بخطتك</div></div>
+    <div class="card f"><div class="n">04</div><div class="x">الكاش باك يحسب على تداولاتك المؤهّلة</div></div>
+  </div>
+  <div class="card dm">
+    <p class="q">أرسل لي كلمة <span class="cy">«كاش باك»</span><br>بالخاص للتفاصيل</p>
+    <p class="h">@emullax</p>
+  </div>
+  <div class="foot"><span class="ltr">@emullax</span><span class="pg">03</span><span class="tag">EMULLAX | TRADE WITH DISCIPLINE.</span></div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <img class="logo" src="../../brand/logo-gradient.png" alt="EMULLAX">
+  <div class="kicker">FAQ</div>
+  <h2 class="ptitle">أسئلة سريعة</h2>
+  <div class="faq" style="margin-top:5mm">
+    <div class="card"><h3>الكاش باك من وين؟</h3><p>من عمولة الشريك اللي توصلني من تداولاتك، وأرجّع لك <b>60%</b> منها.</p></div>
+    <div class="card"><h3>هل هو ربح مضمون؟</h3><p>لا. هو جزء من عمولة الشريك، وما يعوّض الخسارة.</p></div>
+    <div class="card"><h3>لازم أزيد تداولي؟</h3><p>لا. تداول بخطتك وإدارة مخاطرك بس.</p></div>
+    <div class="card"><h3>متى يتحول؟</h3><p>حسب شروط العرض اللي أوضحها لك بالخاص.</p></div>
+  </div>
+  <div class="card warn">
+    <h3>تنبيه</h3>
+    <p>محتوى تعليمي وليس توصية. تداول العملات والعقود مقابل الفروقات عالي المخاطر وقد تخسر رأس مالك. عرض الكاش باك مقدَّم من <span class="ltr">@emullax</span> من عمولته كشريك، وليس عرضاً من Exness. يخضع لشروط العرض وأهلية الحساب، ونقل الوكالة يخضع لموافقة Exness.</p>
+  </div>
+  <div class="foot"><span class="ltr">@emullax</span><span class="pg">04</span><span class="tag">EMULLAX | TRADE WITH DISCIPLINE.</span></div>
+</section>
+
+</body>
+</html>
