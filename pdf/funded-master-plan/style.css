@@ -1,0 +1,103 @@
+@page { size: A4; margin: 0; }
+:root { --bg:#00051A; --card:#030B24; --tx:#FCFCFC; --bl:#3977D5; --lb:#57A1EF; --cy:#93F9FF; --sv:#B8C4D6; --line:rgba(147,249,255,.22); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); }
+body { font-family: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif; color: var(--tx); -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 10.6pt; line-height: 1.75; }
+a { color: inherit; text-decoration: none; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; padding: 25mm 15mm 18mm; background:
+  radial-gradient(ellipse 70% 22% at 0% 100%, rgba(147,249,255,.22) 0%, rgba(87,161,239,.10) 45%, rgba(61,126,225,0) 75%),
+  linear-gradient(178deg, #00051A 0%, #00051A 62%, #061234 100%); }
+.page:last-child { page-break-after: auto; }
+.page::before { content: ""; position: absolute; inset: 0; background-image: url(bg-candles.svg); background-repeat: no-repeat; background-position: left 0 bottom 6mm; background-size: 120mm auto; opacity: .07; pointer-events: none; }
+.page.hero { background: radial-gradient(ellipse 80% 38% at 0% 100%,#93F9FF 0%,rgba(87,161,239,.85) 38%,rgba(61,126,225,0) 75%),linear-gradient(172deg,#00051A 0%,#00051A 30%,#08163D 50%,#1F4590 72%,#3D7EE1 100%); }
+.page.hero::before { opacity: .10; }
+.hdr { position: absolute; top: 9mm; left: 15mm; right: 15mm; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 3mm; }
+.hdr img { height: 9mm; }
+.hdr .sec { font-family: 'Michroma'; font-size: 7pt; letter-spacing: .22em; color: var(--cy); direction: ltr; }
+.ftr { position: absolute; bottom: 8mm; left: 15mm; right: 15mm; display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: rgba(252,252,252,.75); }
+.ftr .tag { font-family: 'Michroma'; font-size: 6.5pt; letter-spacing: .14em; direction: ltr; }
+.ftr .pn { font-family: 'Michroma'; font-size: 8pt; color: var(--cy); }
+.ftr .toc-link { font-size: 7.5pt; color: var(--lb); }
+.ltr, .en { direction: ltr; unicode-bidi: isolate; }
+.en { font-family: 'Michroma'; letter-spacing: .04em; }
+h1, h2, h3, h4 { font-family: 'Tajawal'; font-weight: 800; line-height: 1.3; }
+.kick { font-family: 'Michroma'; font-size: 8pt; letter-spacing: .25em; color: var(--cy); direction: ltr; text-align: right; margin-bottom: 1.5mm; }
+.ptitle { font-size: 21pt; margin-bottom: 1mm; }
+.ptitle .en { font-size: 13pt; font-weight: 400; color: var(--cy); }
+.lead { color: rgba(252,252,252,.85); font-size: 10.5pt; margin-bottom: 5mm; }
+.card { background: rgba(3,11,36,.86); border: 1px solid var(--line); border-radius: 16px; padding: 4.5mm 5.5mm; }
+.card + .card { margin-top: 3.5mm; }
+.card h3 { font-size: 12.5pt; color: var(--cy); margin-bottom: 1mm; }
+.card h3 .num { font-family: 'Michroma'; font-size: 9pt; color: var(--lb); margin-left: 2mm; }
+.card p, .card li { font-size: 10pt; }
+.card ul { padding-right: 5mm; }
+.card li::marker { color: var(--cy); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.grid2 .card + .card { margin-top: 0; }
+.chart { width: 100%; display: block; background: rgba(0,5,26,.75); border: 1px solid var(--line); border-radius: 14px; margin: 3mm 0; }
+.use { margin-top: 1.5mm; font-size: 9.4pt; color: var(--sv); }
+.use b { color: var(--cy); font-family: 'Tajawal'; font-weight: 800; }
+b, strong { font-family: 'Tajawal'; font-weight: 800; }
+.cy { color: var(--cy); } .lb { color: var(--lb); } .sv { color: var(--sv); }
+table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 9.6pt; }
+th { font-family: 'Tajawal'; font-weight: 800; color: var(--cy); text-align: right; padding: 2.4mm 3mm; background: rgba(57,119,213,.22); }
+th:first-child { border-radius: 0 10px 0 0; } th:last-child { border-radius: 10px 0 0 0; }
+td { padding: 2.2mm 3mm; border-bottom: 1px solid rgba(147,249,255,.12); }
+td .en, td.en { font-size: 8.6pt; }
+.tbl { background: rgba(3,11,36,.86); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.note { font-size: 8.6pt; color: var(--sv); margin-top: 3mm; line-height: 1.7; }
+.warn { border: 1px solid rgba(147,249,255,.45); border-radius: 12px; padding: 3mm 4.5mm; font-size: 8.8pt; color: rgba(252,252,252,.9); background: rgba(0,5,26,.9); margin-top: 4mm; }
+.warn b { color: var(--cy); }
+.pill { display: inline-block; font-family: 'Michroma'; font-size: 7pt; letter-spacing: .12em; padding: .6mm 3mm; border: 1px solid var(--cy); border-radius: 99px; color: var(--cy); direction: ltr; }
+.big { font-family: 'Michroma'; direction: ltr; unicode-bidi: isolate; }
+/* stats */
+.stats { display: grid; gap: 3mm; }
+.stat { background: rgba(3,11,36,.86); border: 1px solid var(--line); border-radius: 12px; padding: 3mm; text-align: center; }
+.stat .v { font-family: 'Michroma'; font-size: 13pt; color: var(--cy); direction: ltr; }
+.stat .k { font-size: 8.4pt; color: var(--sv); }
+/* section divider */
+.divider { display: flex; flex-direction: column; justify-content: center; padding: 0 22mm; }
+.divider .no { font-family: 'Michroma'; font-size: 64pt; color: transparent; -webkit-text-stroke: 1.4px var(--cy); direction: ltr; text-align: right; line-height: 1; }
+.divider h2 { font-size: 34pt; margin-top: 6mm; }
+.divider .en2 { font-family: 'Michroma'; font-size: 12pt; color: var(--cy); letter-spacing: .12em; direction: ltr; text-align: right; margin-top: 3mm; }
+.divider p { margin-top: 8mm; font-size: 12pt; color: rgba(252,252,252,.85); max-width: 140mm; }
+/* flow */
+.flow { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.flow .st { width: 120mm; display: flex; align-items: center; gap: 4mm; background: rgba(3,11,36,.9); border: 1px solid var(--line); border-radius: 12px; padding: 2mm 4mm; }
+.flow .st .n { font-family: 'Michroma'; color: var(--cy); font-size: 10pt; width: 9mm; text-align: center; }
+.flow .st .e { font-family: 'Michroma'; font-size: 9.5pt; direction: ltr; width: 44mm; text-align: left; }
+.flow .st .a { font-size: 9.3pt; color: var(--sv); flex: 1; }
+.flow .ar { color: var(--cy); font-size: 11pt; line-height: 1.1; }
+/* journal */
+.field { border: 1px solid rgba(147,249,255,.28); border-radius: 8px; padding: 1.2mm 3mm; min-height: 11mm; }
+.field .fl { font-size: 7.8pt; color: var(--cy); }
+.field .fl .en { font-size: 6.6pt; color: var(--lb); margin-right: 1.5mm; }
+.log td { height: 12.5mm; border-bottom: 1px solid rgba(147,249,255,.2); border-left: 1px solid rgba(147,249,255,.1); }
+.log th { font-size: 7.6pt; padding: 2mm 1.5mm; line-height: 1.4; text-align: center; }
+.log th .en { display: block; font-size: 5.8pt; color: var(--lb); }
+/* quiz */
+.q { margin-bottom: 2.6mm; break-inside: avoid; }
+.q .qt { font-family: 'Tajawal'; font-weight: 700; font-size: 10.2pt; }
+.q .qt .qn { font-family: 'Michroma'; color: var(--cy); font-size: 8.5pt; margin-left: 2mm; }
+.q .op { display: grid; grid-template-columns: 1fr 1fr; gap: .5mm 6mm; font-size: 9.2pt; color: rgba(252,252,252,.88); padding-right: 6mm; }
+.q .op > span::before { content: "○ "; color: var(--cy); }
+/* toc */
+.toc a { display: flex; align-items: baseline; gap: 3mm; padding: 2.1mm 0; border-bottom: 1px solid rgba(147,249,255,.12); }
+.toc .tn { font-family: 'Michroma'; font-size: 8.5pt; color: var(--cy); width: 10mm; }
+.toc .tt { font-family: 'Tajawal'; font-weight: 700; font-size: 11.5pt; }
+.toc .te { font-family: 'Michroma'; font-size: 6.8pt; color: var(--lb); direction: ltr; letter-spacing: .08em; }
+.toc .dots { flex: 1; border-bottom: 1px dotted rgba(147,249,255,.3); transform: translateY(-1mm); }
+.toc .tp { font-family: 'Michroma'; font-size: 9pt; color: var(--cy); }
+.toc .sub a { padding: 1.1mm 0 1.1mm; border-bottom: 0; }
+.toc .sub .tt { font-size: 9.6pt; font-weight: 400; font-family: 'IBM Plex Sans Arabic'; color: rgba(252,252,252,.85); padding-right: 13mm; }
+
+.chart, .mll { direction: ltr; }
+.card h3.h3x { display: flex; align-items: baseline; gap: 2.5mm; flex-wrap: wrap; }
+.card h3 .h3en { font-family: 'Michroma'; font-size: 7.6pt; font-weight: 400; color: var(--lb); letter-spacing: .06em; direction: ltr; }
+.q .qt { display: flex; align-items: baseline; gap: 1mm; }
+.kz .stat .v { font-size: 8pt !important; }
+.cb .pct .ps { font-family: 'Tajawal'; font-weight: 800; font-size: 70pt; margin-left: 2mm; }
+
+#topstep .card { padding: 3.5mm 5mm; }
+#topstep td { padding: 1.7mm 3mm; }
+#keyT td { padding: 1.6mm 2.4mm; font-size: 8.6pt; line-height: 1.5; }
