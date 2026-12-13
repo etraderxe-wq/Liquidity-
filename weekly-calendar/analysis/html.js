@@ -60,11 +60,11 @@ const evs=D.events.map(e=>`<article class="card l${e.lvl}"><div class="eh"><span
 <div class="tm">${num(e.day)}<b class="${/\d/.test(e.t)?'n':''}">${esc(e.t)}</b></div></div>
 <div class="fc">${e.fc.map(([k,v])=>`<span><em>${num(k)}</em>${num(v)}</span>`).join('')}</div><div class="nt">${num(e.note)}</div></article>`).join('');
 const P=D.promo;
-const html=`<title>${esc(D.title||D.theme)}</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+const html=`<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>${esc(D.title||D.theme)}</title>
+<meta name="claude:search" content="تحليل أسبوعي بالعربية للتقويم الاقتصادي بتوقيت الكويت: جدول يومي للأحداث، التأثير المتوقع على العملات والذهب، وأبرز المخاطر. Weekly Arabic forex economic calendar analysis with daily table, currency and gold impact, and risks, in a navy and blue brand style.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Tajawal:wght@700;800;900&family=Michroma&display=swap">
-<style>${css}</style>
+<style>${css}</style></head><body>
 <div class="bgw" dir="rtl" lang="ar"><main class="wrap">
 <header><div><div class="lbl"><b>LIQUIDITY GROUP</b> · تحليل الأجندة الاقتصادية</div><h1>${esc(D.theme)}</h1><div class="rg">${num(D.range)} · بتوقيت الكويت <span class="n">(UTC+3)</span></div></div>
 <img src="${img(path.join(root,'brand/logo-gradient.png'))}" alt="EMULLAX"></header>
@@ -82,5 +82,5 @@ ${P?`<section class="card pad promo"><div class="tx"><div class="big"><span clas
 <img src="${img(path.join(here,P.qr))}" alt="رمز QR لرابط التسجيل"></section>`:''}
 ${D.sources?`<section class="src">مصادر التوقعات (إجماع السوق وقت كتابة التقرير):<ul>${D.sources.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul></section>`:''}
 <footer><b>@emullax</b><span>المواعيد والتوقعات قابلة للتغيير · ليست توصية استثمارية</span></footer>
-</main></div>`;
+</main></div></body></html>`;
 const out=path.join(path.dirname(file),D.id+'.html');fs.writeFileSync(out,html);console.log(out,Math.round(html.length/1024)+'KB');
