@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>EMULLAX — Mindset Reel Storyboard</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+@page { size: A4; margin: 0; }
+:root { --bg:#00040F; --card:#030B1F; --tx:#F4F6FA; --bl:#3977D5; --lb:#57A1EF; --cy:#93F9FF; --sv:#B8C4D6; --mu:#7C8699; --line:rgba(147,249,255,.2); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); }
+body { font-family: 'IBM Plex Sans Arabic','Tajawal',sans-serif; color: var(--tx); -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 9.6pt; line-height: 1.7; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; padding: 24mm 13mm 16mm;
+  background: radial-gradient(120% 50% at 15% 105%, rgba(57,119,213,.28), transparent 60%), linear-gradient(#000 0%, #01040c 55%, #020a1c 100%); }
+.hdr { position: absolute; top: 9mm; left: 13mm; right: 13mm; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 3mm; }
+.hdr img { height: 7mm; } .hdr .sec { font-family: 'Michroma'; font-size: 6.8pt; letter-spacing: .24em; color: var(--cy); direction: ltr; }
+.ftr { position: absolute; bottom: 7mm; left: 13mm; right: 13mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--mu); }
+.ftr .pn { font-family: 'Michroma'; color: var(--cy); }
+.en { font-family: 'Michroma'; direction: ltr; unicode-bidi: isolate; letter-spacing: .12em; }
+.kick { font-family: 'Michroma'; font-size: 7.5pt; letter-spacing: .25em; color: var(--cy); direction: ltr; text-align: right; }
+h1 { font-family: 'Tajawal'; font-weight: 900; font-size: 22pt; line-height: 1.25; margin: 1mm 0 3mm; }
+h2 { font-family: 'Tajawal'; font-weight: 900; font-size: 15pt; margin: 0 0 2mm; } h2 .en { font-size: 9pt; color: var(--cy); margin-right: 2mm; font-weight: 400; }
+h3 { font-family: 'Tajawal'; font-weight: 800; font-size: 11pt; color: var(--cy); margin-bottom: 1mm; }
+p { color: var(--sv); } b { color: var(--tx); }
+.card { background: rgba(3,11,31,.86); border: 1px solid var(--line); border-radius: 12px; padding: 3.6mm 4.4mm; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; } .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 3mm; }
+ul { padding-right: 4.5mm; color: var(--sv); } li { margin: .6mm 0; } li::marker { color: var(--cy); }
+.shot { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: rgba(3,11,31,.9); margin-bottom: 4mm; }
+.shot img { width: 100%; height: 58mm; object-fit: cover; display: block; }
+.shot .meta { display: grid; grid-template-columns: 34mm 1fr 1fr; gap: 0; }
+.shot .meta > div { font-size: 8.4pt; line-height: 1.6; padding: 2.2mm 3mm; border-top: 1px solid var(--line); }
+.shot .meta > div + div { border-right: 1px solid var(--line); }
+.tag { font-family: 'Michroma'; font-size: 6.5pt; letter-spacing: .2em; color: var(--cy); direction: ltr; display: block; text-align: right; margin-bottom: .6mm; }
+.big { font-family: 'Michroma'; font-size: 13pt; letter-spacing: .3em; direction: ltr; color: var(--tx); }
+.tc { font-family: 'Michroma'; font-size: 8pt; color: var(--lb); direction: ltr; unicode-bidi: isolate; }
+table { width: 100%; border-collapse: collapse; font-size: 8.6pt; }
+th { font-family: 'Tajawal'; font-weight: 800; color: var(--cy); text-align: right; padding: 1.8mm 2.4mm; background: rgba(57,119,213,.2); }
+td { padding: 1.6mm 2.4mm; border-top: 1px solid rgba(147,249,255,.12); color: var(--sv); vertical-align: top; }
+td.tc { white-space: nowrap; }
+.tbl { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: rgba(3,11,31,.86); }
+.bar { position: relative; height: 16mm; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; direction: ltr; background: rgba(3,11,31,.9); }
+.bar span { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; font-family: 'Michroma'; font-size: 5.6pt; letter-spacing: .08em; color: var(--tx); border-left: 1px solid rgba(147,249,255,.35); text-align: center; line-height: 1.3; }
+.ticks { position: relative; height: 4mm; direction: ltr; font-family: 'Michroma'; font-size: 5.5pt; color: var(--mu); }
+.ticks i { position: absolute; font-style: normal; transform: translateX(-50%); }
+.cover-img { position: absolute; left: 0; top: 0; width: 98mm; height: 297mm; object-fit: cover; }
+.cover-fade { position: absolute; left: 0; top: 0; width: 98mm; height: 297mm; background: linear-gradient(90deg, transparent 70%, #000 100%); }
+.cover-tx { position: absolute; right: 13mm; top: 0; bottom: 0; width: 92mm; display: flex; flex-direction: column; justify-content: center; }
+.swatch { display: inline-block; width: 9mm; height: 9mm; border-radius: 3px; margin-left: 2mm; vertical-align: middle; border: 1px solid var(--line); }
+.quote { font-family: 'Michroma'; direction: ltr; text-align: center; font-size: 11pt; letter-spacing: .22em; line-height: 2; padding: 5mm 0; }
+</style></head><body>
+
+<!-- 1 · COVER -->
+<section class="page" style="padding:0">
+  <img class="cover-img" src="img/f_6.5.jpg"><div class="cover-fade"></div>
+  <div class="cover-tx">
+    <img src="img/logo.png" style="width:44mm;margin-bottom:10mm">
+    <div class="kick">CINEMATIC REEL · STORYBOARD</div>
+    <h1 style="font-size:27pt">ستوري بورد ريل<br><span class="en" style="font-size:15pt;color:var(--cy);letter-spacing:.2em">THE MINDSET</span></h1>
+    <p style="font-size:10.5pt">إعادة ابتكار فكرة الفيديو المرجعي (ثلاث لقطات سينمائية مكدّسة، بطل وحيد، وكلمة واحدة) وتحويلها لعقلية المتداول المحترف في ستة مفاهيم.</p>
+    <div class="card" style="margin-top:7mm">
+      <table><tr><td>المقاس</td><td class="tc">1080 × 1920 · 9:16 · 30fps</td></tr>
+      <tr><td>المدة</td><td class="tc">26s</td></tr>
+      <tr><td>المفاهيم</td><td class="tc" style="white-space:normal;line-height:1.6">DISCIPLINE · PATIENCE · LIQUIDITY · RISK MANAGEMENT · EXECUTION · CONSISTENCY</td></tr>
+      <tr><td>الملف</td><td class="tc">EMULLAX-Mindset-Reel.mp4</td></tr></table>
+    </div>
+    <p style="margin-top:6mm;font-size:8pt">مرفق مع هذا الستوري بورد فيديو منفَّذ فعلياً، وكل الصور هنا مأخوذة منه.</p>
+  </div>
+</section>
+
+<!-- 2 · REFERENCE ANALYSIS -->
+<section class="page">
+  <div class="hdr"><img src="img/logo.png"><span class="sec">01 · REFERENCE ANALYSIS</span></div>
+  <div class="kick">BREAKDOWN</div><h2>تحليل الفيديو المرجعي</h2>
+  <div class="grid2" style="grid-template-columns:52mm 1fr;align-items:start">
+    <img src="img/ref.jpg" style="width:52mm;border-radius:10px;border:1px solid var(--line)">
+    <div>
+      <div class="card" style="margin-bottom:3mm"><h3>البنية</h3><ul>
+        <li><b>إطار واحد ثابت</b> مدته <span class="tc">15s</span> (<span class="tc">720×1280</span>)، ما فيه ولا قطع (Cut) واحد.</li>
+        <li>ثلاث لقطات سينمائية عريضة <span class="tc">≈2.4:1</span> مكدّسة فوق بعض بين أشرطة سوداء، وكأنه <b>Triptych</b> (لوحة من ثلاث أجزاء).</li>
+        <li>كل لقطة فيها <b>بطل وحيد كظلّ (Silhouette)</b> في المنتصف، وكلمة إنجليزية وحدة متباعدة الحروف بخط رفيع أبيض: <span class="en">HOPE · RESPONSIBILITY · JUSTICE</span>.</li>
+        <li>الحروف تتقاطع مع جسم البطل، يعني النص جزء من المشهد مو فوقه.</li></ul></div>
+      <div class="card" style="margin-bottom:3mm"><h3>الحركة والإضاءة</h3><ul>
+        <li><b>Cinemagraph:</b> الكاميرا ثابتة، والحياة كلها في الجو: دخان يتحرك، عباءة ترفرف، شرر ونار تومض.</li>
+        <li>كل لقطة لها <b>Grade لوني مختلف</b> (ذهبي ضبابي ← تيل بارد ← أحمر ناري)، وكلها <b>إضاءة خلفية قوية</b> (Backlight) تخلّي البطل ظل أسود.</li></ul></div>
+      <div class="card"><h3>الصوت</h3><ul>
+        <li>موسيقى ملحمية متصلة بمستوى ثابت <span class="tc">≈ −16 dB</span> من أول ثانية لآخرها، بدون تعليق صوتي.</li>
+        <li>القوة النفسية تجي من <b>الصمت البصري</b>: ثلاث قيم بثلاث كلمات بس.</li></ul></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:4mm"><h3>شنو احتفظنا فيه وشنو طوّرنا</h3>
+    <div class="grid2"><ul><li>✔ الـ Triptych: ثلاث لقطات <span class="tc">2.4:1</span> مكدّسة.</li><li>✔ بطل وحيد كظلّ، وكلمة وحدة متباعدة الحروف.</li><li>✔ لقطات Cinemagraph: الجو يتحرك والكاميرا تقريباً ثابتة.</li><li>✔ Grade مختلف لكل لقطة، وموسيقى ملحمية بدون تعليق.</li></ul>
+    <ul><li>➜ <b>فصلين</b> بدل فصل واحد عشان نغطي <b>ستة مفاهيم</b>.</li><li>➜ كل لقطة <b>تنفتح مثل الغالق</b> (Shutter) بخط ضوء، وحروف الكلمة <b>تتفتح من النص للأطراف</b>.</li><li>➜ سطر عربي قصير تحت كل كلمة يوصل المعنى.</li><li>➜ <b>خاتمة العلامة</b>: الشعار ثم الجملة الختامية.</li></ul></div></div>
+  <div class="card" style="margin-top:4mm"><h3>الهوية اللونية</h3>
+    <p><span class="swatch" style="background:#000"></span><span class="swatch" style="background:#0b0e14"></span><span class="swatch" style="background:#00051A"></span><span class="swatch" style="background:#3977D5"></span><span class="swatch" style="background:#57A1EF"></span><span class="swatch" style="background:#93F9FF"></span><span class="swatch" style="background:#B8C4D6"></span></p>
+    <p style="margin-top:2mm">طلبت أسود ورمادي غامق مع لمسات ذهبية. نفّذنا <b>الأسود والفحمي</b> بالكامل، لكن بدل الذهبي استخدمنا <b>ضوء فضي بارد ولمسات سماوية وزرقاء</b> لأن هوية EMULLAX الرسمية زرقاء. النتيجة نفس الفخامة الداكنة، وبنفس لون علامتك.</p></div>
+  <div class="ftr"><span>EMULLAX | LIQUIDITY GROUP</span><span class="pn">02</span></div>
+</section>
+
+<!-- 3 · STRUCTURE / TIMELINE -->
+<section class="page">
+  <div class="hdr"><img src="img/logo.png"><span class="sec">02 · STRUCTURE & TIMING</span></div>
+  <div class="kick">TIMELINE · 26s</div><h2>التسلسل والتوقيت</h2>
+  <div class="bar" id="bar"></div><div class="ticks" id="ticks"></div>
+  <div class="grid2" style="margin-top:5mm">
+    <img src="img/f_6.5.jpg" style="width:100%;height:92mm;object-fit:cover;border-radius:10px;border:1px solid var(--line)">
+    <img src="img/f_14.jpg" style="width:100%;height:92mm;object-fit:cover;border-radius:10px;border:1px solid var(--line)">
+  </div>
+  <div class="grid3" style="margin-top:4mm">
+    <div class="card"><h3>الفصل ١ <span class="en tc">0–7.8s</span></h3><p>الفصل الأول عن <b>العقل</b>: الانضباط، الصبر، وقراءة السيولة. اللقطات تنفتح وحدة ورا الثانية، كل <span class="tc">1.5s</span>، من فوق لتحت.</p></div>
+    <div class="card"><h3>الفصل ٢ <span class="en tc">8.4–16.1s</span></h3><p>الفصل الثاني عن <b>الفعل</b>: المخاطرة، التنفيذ، والاستمرارية. الإيقاع أقوى والعاصفة أعنف.</p></div>
+    <div class="card"><h3>الخاتمة <span class="en tc">16.4–26s</span></h3><p>اللقطات الثلاث تنطوي في <b>خط ضوء واحد</b>، يطلع بعده الشعار، وبعدين الجملة الختامية.</p></div>
+  </div>
+  <div class="card" style="margin-top:4mm"><h3>قواعد الإخراج العامة</h3><ul>
+    <li><b>فتح اللقطة:</b> قناع عمودي يتمدد من المنتصف <span class="tc">0.9s · expoOut</span>، مع خطّي ضوء سماوي على الحواف.</li>
+    <li><b>الكاميرا:</b> كل لقطة تبدأ بتكبير <span class="tc">106%</span> وتستقر على <span class="tc">100%</span> خلال <span class="tc">7s</span> (Slow settle). في EXECUTION البطل يتقدّم للكاميرا (Push-in <span class="tc">+7%</span>).</li>
+    <li><b>الكلمة:</b> خط Michroma مقاس <span class="tc">40px</span> (و<span class="tc">34px</span> لـ RISK MANAGEMENT)، تباعد <span class="tc">0.62em</span>. الحروف تتفتح من النص للأطراف بفارق <span class="tc">0.06s</span> بين كل حرف.</li>
+    <li><b>السطر العربي:</b> خط Tajawal <span class="tc">26px</span> فضي، يطلع بعد فتح اللقطة بـ<span class="tc">1.3s</span>، وفوقه تدرّج أسود خفيف عشان يكون مقروء.</li>
+    <li><b>الإغلاق:</b> اللقطات تنطوي بنفس ترتيب فتحها، بفارق <span class="tc">0.2s</span> بين كل وحدة <span class="tc">(expoIn 0.5s)</span>.</li></ul></div>
+  <div class="ftr"><span>EMULLAX | LIQUIDITY GROUP</span><span class="pn">03</span></div>
+</section>
+
+<div id="shots"></div>
+
+<!-- END CARD -->
+<section class="page">
+  <div class="hdr"><img src="img/logo.png"><span class="sec">05 · BRAND ENDING</span></div>
+  <div class="kick">END CARD</div><h2>الخاتمة والعلامة</h2>
+  <div class="grid2"><img src="img/f_19.5.jpg" style="width:100%;height:80mm;object-fit:cover;border-radius:10px;border:1px solid var(--line)"><img src="img/f_24.6.jpg" style="width:100%;height:80mm;object-fit:cover;border-radius:10px;border:1px solid var(--line)"></div>
+  <div class="tbl" style="margin-top:4mm"><table>
+    <tr><th>الوقت</th><th>الحدث</th><th>الحركة / الإضاءة</th></tr>
+    <tr><td class="tc">15.2–15.9</td><td>اللقطات الست تنطوي</td><td>كل لقطة تتسكّر لخط، بفارق <span class="tc">0.2s</span> بين كل وحدة</td></tr>
+    <tr><td class="tc">15.9–16.9</td><td>خط ضوء أفقي في نص الشاشة</td><td>يتمدد من النص للأطراف، توهّج سماوي، ثم Crossfade <span class="tc">0.6s</span></td></tr>
+    <tr><td class="tc">16.6–21.0</td><td>شعار <span class="en">EMULLAX</span></td><td>يظهر تدريجياً ويصغر من <span class="tc">104%</span> إلى <span class="tc">100%</span>، ويمر عليه بريق ضوء (Light sweep) من <span class="tc">17.4</span> إلى <span class="tc">18.8</span></td></tr>
+    <tr><td class="tc">18.2–21.0</td><td><span class="en">TRADE WITH DISCIPLINE.</span></td><td>حروف تتفتح من النص، تحت الشعار</td></tr>
+    <tr><td class="tc">22.0 / 22.6</td><td><span class="en">THE MARKET REWARDS / DISCIPLINE.</span></td><td>أبيض، سطرين، تباعد عريض</td></tr>
+    <tr><td class="tc">23.8</td><td><span class="en">NOT DESPERATION.</span></td><td>بلون سماوي متوهّج، وهي <b>ضربة الختام</b> (Braam + Impact)</td></tr>
+    <tr><td class="tc">24.3</td><td><span class="en">@emullax</span></td><td>صغير فضي</td></tr>
+    <tr><td class="tc">25.8–26</td><td>إظلام</td><td>Fade to black</td></tr></table></div>
+  <div class="card" style="margin-top:4mm"><div class="quote">THE MARKET REWARDS DISCIPLINE.<br><span style="color:var(--cy)">NOT DESPERATION.</span></div></div>
+  <div class="ftr"><span>EMULLAX | LIQUIDITY GROUP</span><span class="pn">07</span></div>
+</section>
+
+<!-- SOUND -->
+<section class="page">
+  <div class="hdr"><img src="img/logo.png"><span class="sec">06 · MUSIC & SOUND DESIGN</span></div>
+  <div class="kick">SCORE · 72 BPM · D MINOR</div><h2>الموسيقى والمؤثرات الصوتية</h2>
+  <div class="grid2">
+    <div class="card"><h3>الاتجاه الموسيقي</h3><ul>
+      <li><b>Epic trailer, minimal:</b> صوت جهير منخفض ممتد (Drone) في <span class="tc">D</span>، وفوقه <b>Braam</b> (نفخة نحاسية ضخمة منخفضة، مثل أفلام الإثارة) في بداية كل فصل.</li>
+      <li><b>طبل Taiko</b> مع كل لقطة تنفتح (ضربة وارتداد خفيف)، يعني الإيقاع يمشي مع الصورة.</li>
+      <li>الفصل الثاني فيه <b>نبض متكرر (Ostinato)</b> يتصاعد، يعطي إحساس الضغط والتوتر.</li>
+      <li><b>صمت قصير</b> قبل الشعار، ثم Impact كبير، وبعده Pad هادي تحت الجملة الختامية.</li></ul>
+      <p style="margin-top:2mm;font-size:8pt">الموسيقى في النسخة المرفقة كلها مُركّبة بالكمبيوتر، فما عليها حقوق. إذا تبي موسيقى مكتبية: ابحث عن <span class="en">"epic minimal trailer · braam · 70–80 BPM"</span> بمكتبة مرخّصة مثل Artlist أو Epidemic Sound، وطابق الضربات على التوقيتات اللي تحت.</p></div>
+    <div class="tbl"><table><tr><th>الوقت</th><th>المؤثر</th></tr>
+      <tr><td class="tc">0.6</td><td>Boom + Braam + Taiko (فتح DISCIPLINE)</td></tr>
+      <tr><td class="tc">2.1 / 3.6</td><td>Taiko + Swoosh (PATIENCE / LIQUIDITY)</td></tr>
+      <tr><td class="tc">2.4–6.0</td><td>تكّات ساعة خفيفة (الصبر)</td></tr>
+      <tr><td class="tc">6.2</td><td>Shimmer: السعر يكسح السيولة (Sweep)</td></tr>
+      <tr><td class="tc">7.3–8.4</td><td>Riser ← Reverse whoosh ← Impact</td></tr>
+      <tr><td class="tc">8.4</td><td>Braam للفصل الثاني + Taiko</td></tr>
+      <tr><td class="tc">9.3–9.4</td><td>Glitch + Boom (البرق)</td></tr>
+      <tr><td class="tc">10.2–10.4</td><td>Whoosh + Impact (انفجار التنفيذ)</td></tr>
+      <tr><td class="tc">15.1–16.5</td><td>Riser ← Reverse ← Sub-drop + Impact</td></tr>
+      <tr><td class="tc">17.2</td><td>Shimmer على الشعار</td></tr>
+      <tr><td class="tc">23.8</td><td>Braam قصير + Impact (NOT DESPERATION)</td></tr></table></div>
+  </div>
+  <div class="card" style="margin-top:4mm"><h3>مواصفات التسليم</h3><ul>
+    <li><span class="tc">MP4 · H.264 · 1080×1920 · 30fps · AAC 192k · −14 LUFS</span>، يعني جاهز لانستقرام مباشرة.</li>
+    <li>منطقة الأمان: كل النصوص بين <span class="tc">y 273</span> و<span class="tc">y 1647</span>، يعني بعيدة عن واجهة انستقرام فوق وتحت.</li>
+    <li>الكابشن المقترح: <b>«السوق ما يكافئ اليائس… يكافئ المنضبط.»</b> + <span class="en">#EMULLAX #TradingMindset #Forex</span></li></ul></div>
+  <div class="card" style="margin-top:4mm"><h3>ممنوعات الإخراج</h3><ul>
+    <li>ما فيه متداول مبتسم، ولا فلوس طايرة، ولا سيارات فخمة، ولا وعود أرباح.</li>
+    <li>ما فيه ألوان صارخة ولا أحمر وأخضر فاقع: الشموع بالفضي والسماوي بس.</li>
+    <li>ما فيه أي ذكر لدورة أو شركة وساطة. هذا عمل عن <b>العقلية</b>.</li></ul></div>
+  <div class="ftr"><span>EMULLAX | LIQUIDITY GROUP</span><span class="pn">08</span></div>
+</section>
+
+<script>
+const S = [
+ { n:1, w:'DISCIPLINE', ar:'الانضباط هو الفرق بين المحترف والمقامر.', img:'p1', o:0.6, c:7.3, slot:'أعلى · الفصل ١',
+   shot:'لقطة واسعة متناظرة (Wide Symmetric): بطل واقف وحده وسط قاعة مؤسسة مالية بأعمدة، وعلى الجدار البعيد شاشة شموع باهتة.',
+   cam:'ثابتة على مستوى العين، وتستقر من <span class="tc">106%</span> إلى <span class="tc">100%</span>.',
+   light:'إضاءة علوية قاسية (Top light) على شكل مخروط فضي، وبقعة ضوء على الأرض، وانعكاس البطل تحته.',
+   fx:'غبار يطفو داخل الضوء، وضباب منخفض، ووميض خفيف في شدة الضوء.', snd:'Boom + Braam + Taiko' },
+ { n:2, w:'PATIENCE', ar:'انتظر الفرصة… لا تطاردها.', img:'p2', o:2.1, c:7.5, slot:'وسط · الفصل ١',
+   shot:'لقطة من الخلف فوق الكتف (Over-the-shoulder): المتداول جالس قدام شاشة وحدة في الليل، والمطر على الزجاج.',
+   cam:'ثابتة، والرأس يحجب جزء من أسفل الشاشة.',
+   light:'ضوء الشاشة الأزرق يرسم حواف البطل (Rim light)، وأضواء المدينة ورا مغبّشة (Bokeh).',
+   fx:'شمعة أخيرة <b>تتكوّن ببطء شديد</b> خلال 6 ثواني تحت خط أفقي متقطع، يعني ينتظر التأكيد. والمطر مستمر.', snd:'Taiko + تكّات ساعة' },
+ { n:3, w:'LIQUIDITY', ar:'السوق لا يتحرك عشوائياً. افهم أين السيولة.', img:'p3', o:3.6, c:7.7, slot:'أسفل · الفصل ١',
+   shot:'لقطة واسعة جداً: البطل صغير قدام جدار ضخم من الشموع، وفيها قمم متساوية (Equal highs) عليها خط سيولة متقطع يتحرك.',
+   cam:'ثابتة. الأرض تحت مثل الماء وتعكس البطل.',
+   light:'توهّج سماوي من الشارت، وإضاءة حواف خفيفة على البطل.',
+   fx:'عند <span class="tc">6.2s</span> <b>ذيل شمعة يخترق الخط</b> (Liquidity sweep) ويطلع منه وميض ضوئي، وتموجات على الماء.', snd:'Taiko + Shimmer' },
+ { n:4, w:'RISK MANAGEMENT', ar:'احمِ رأس مالك قبل أن تطارد الربح.', img:'p4', o:8.4, c:15.2, slot:'أعلى · الفصل ٢',
+   shot:'لقطة متوسطة واسعة: البطل واقف في عاصفة، والمعطف يرفرف، وورا سوق ينهار بشموع هابطة.',
+   cam:'ثابتة، وتستقر ببطء.',
+   light:'سماء فحمية، وبرق يضوي المشهد كامل عند <span class="tc">9.3 · 11.1 · 11.4 · 14.0</span>.',
+   fx:'<b>خط حماية سماوي</b> (وقف الخسارة) يتمدد قدام البطل من <span class="tc">9.8</span> إلى <span class="tc">10.9</span>، ومطر قوي مائل.', snd:'Braam + Boom البرق' },
+ { n:5, w:'EXECUTION', ar:'اكتملت الشروط؟ نفّذ بلا تردد.', img:'p5', o:9.9, c:15.4, slot:'وسط · الفصل ٢',
+   shot:'لقطة بطولية (Hero walk): البطل يمشي باتجاه الكاميرا وطالع من انفجار ضوئي.',
+   cam:'تقترب من البطل (Push-in) بنسبة <span class="tc">+7%</span> خلال 6 ثواني.',
+   light:'إضاءة خلفية قوية زرقاء-بيضاء، ووهج أفقي عريض (Anamorphic flare)، وإضاءة حواف قوية.',
+   fx:'خط سعر <b>يخترق للأعلى</b> (Breakout) ورا البطل، وشرر يطير للأعلى. وهذي اللقطة المقابلة لـ JUSTICE في المرجع.', snd:'Whoosh + Impact' },
+ { n:6, w:'CONSISTENCY', ar:'النجاح ليس صفقة… بل نتائج تتكرر.', img:'p6', o:11.4, c:15.6, slot:'أسفل · الفصل ٢',
+   shot:'لقطة جانبية (Profile): البطل يطلع درج درجاته <b>متساوية الارتفاع</b> مع الفجر.',
+   cam:'ثابتة، والبطل هو اللي يتحرك.',
+   light:'أفق أزرق فاتح وقت الفجر، والسماء فوق كحلي فيها نجوم.',
+   fx:'حواف الدرجات <b>تضوي وحدة ورا الثانية</b> (<span class="tc">0.18s</span> بين كل وحدة)، يعني نتائج تتكرر.', snd:'Ostinato يتصاعد' }
+];
+const pages = []; for (let i = 0; i < S.length; i += 2) pages.push(S.slice(i, i + 2));
+document.getElementById('shots').outerHTML = pages.map((pg, pi) => `<section class="page"><div class="hdr"><img src="img/logo.png"><span class="sec">${String(pi + 3).padStart(2, '0')} · SHOT LIST</span></div>
+  <div class="kick">SCENES ${pg[0].n}–${pg[pg.length - 1].n}</div><h2>المشاهد مشهد بمشهد</h2>` + pg.map(s => `
+  <div class="shot"><img src="img/${s.img}.jpg"><div class="meta">
+   <div><span class="tag">SCENE ${s.n}</span><div class="big" style="font-size:${s.w.length > 11 ? 6.4 : 7.6}pt;letter-spacing:.14em;white-space:normal">${s.w}</div><div style="color:var(--sv);font-size:8pt;margin-top:1mm">${s.slot}</div>
+     <div style="margin-top:2mm;font-size:8pt;line-height:1.9">
+     <span class="tag">TIMING</span>فتح اللقطة <span class="tc">${s.o.toFixed(1)}</span><br>الكلمة <span class="tc">${(s.o + .55).toFixed(2)} → ${(s.o + 1.6).toFixed(1)}</span><br>السطر العربي <span class="tc">${(s.o + 1.3).toFixed(1)}</span><br>الإغلاق <span class="tc">${s.c.toFixed(1)}</span></div></div>
+   <div><span class="tag">SHOT · CAMERA</span>${s.shot}<br><span style="color:var(--lb)">الكاميرا:</span> ${s.cam}<span class="tag" style="margin-top:1.6mm">ON-SCREEN</span><b>${s.ar}</b></div>
+   <div><span class="tag">LIGHT</span>${s.light}<span class="tag" style="margin-top:1.6mm">MOTION · VFX</span>${s.fx}<span class="tag" style="margin-top:1.6mm">SOUND</span><span class="en" style="font-size:7pt">${s.snd}</span></div>
+  </div></div>`).join('') + `<div class="ftr"><span>EMULLAX | LIQUIDITY GROUP</span><span class="pn">${String(pi + 4).padStart(2, '0')}</span></div></section>`).join('');
+// timeline bar
+const seg = [[0, .6, '·'], [.6, 7.8, 'ACT I · DISCIPLINE / PATIENCE / LIQUIDITY'], [7.8, 8.4, '·'], [8.4, 16.1, 'ACT II · RISK / EXECUTION / CONSISTENCY'], [16.1, 16.9, 'LIGHT'], [16.9, 21.2, 'LOGO · TRADE WITH DISCIPLINE.'], [21.2, 26, 'THE MARKET REWARDS…']];
+const col = ['#000', '#0b1a33', '#000', '#132a52', '#3977D5', '#0b1a33', '#132a52'];
+document.getElementById('bar').innerHTML = seg.map(([a, b, l], i) => `<span style="left:${a / 26 * 100}%;width:${(b - a) / 26 * 100}%;background:${col[i]}">${l}</span>`).join('');
+document.getElementById('ticks').innerHTML = [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26].map(t => `<i style="left:${t / 26 * 100}%">${t}s</i>`).join('');
+</script>
+</body></html>
