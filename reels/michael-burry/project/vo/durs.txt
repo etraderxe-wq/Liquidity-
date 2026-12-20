@@ -1,0 +1,15 @@
+vo/l01.wav 2.634708
+vo/l02.wav 3.688542
+vo/l03.wav 5.080792
+vo/l04.wav 3.044333
+vo/l05.wav 3.000667
+vo/l06.wav 3.991958
+vo/l07.wav 2.649958
+vo/l08.wav 3.315417
+vo/l09.wav 3.405125
+vo/l10.wav 2.160542
+vo/l11.wav 2.702417
+vo/l12.wav 4.117750
+vo/l13.wav 2.441292
+vo/l14.wav 3.313333
+vo/l15.wav 1.845292

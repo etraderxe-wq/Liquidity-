@@ -1,0 +1,79 @@
+{
+ "name": "Michael Burry reel",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 60,
+ "palette": {
+  "bg": "#010204",
+  "ink": "#FCFCFC",
+  "acc": "#57A1EF",
+  "clay": "#3977D5",
+  "hi": "#93F9FF",
+  "mut": "#9AA4B8"
+ },
+ "fonts": {
+  "display": "Tajawal",
+  "body": "Tajawal",
+  "num": "Inter"
+ },
+ "images": {
+  "logo": "assets/logo.png"
+ },
+ "extraFonts": [
+  {
+   "family": "Michroma",
+   "file": "assets/michroma.woff2",
+   "weight": "400"
+  }
+ ],
+ "post": {
+  "grain": 0.05,
+  "vignette": 0.55
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "file": "scenes/s1.js"
+  },
+  {
+   "id": "s2",
+   "file": "scenes/s2.js",
+   "transition": {
+    "type": "dip",
+    "dur": 0.6,
+    "color": "#000000"
+   }
+  },
+  {
+   "id": "s3",
+   "file": "scenes/s3.js",
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.8
+   }
+  },
+  {
+   "id": "s4",
+   "file": "scenes/s4.js",
+   "transition": {
+    "type": "dip",
+    "dur": 0.8,
+    "color": "#000000"
+   }
+  },
+  {
+   "id": "s5",
+   "file": "scenes/s5.js",
+   "transition": {
+    "type": "dip",
+    "dur": 0.8,
+    "color": "#000000"
+   }
+  },
+  {
+   "id": "subs",
+   "file": "scenes/subs.js"
+  }
+ ]
+}

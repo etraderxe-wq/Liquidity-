@@ -1,0 +1,77 @@
+[
+ {
+  "file": "vo/l01.wav",
+  "start": 0.6,
+  "dur": 2.635
+ },
+ {
+  "file": "vo/l02.wav",
+  "start": 3.5,
+  "dur": 3.689
+ },
+ {
+  "file": "vo/l03.wav",
+  "start": 8.0,
+  "dur": 5.081
+ },
+ {
+  "file": "vo/l04.wav",
+  "start": 13.4,
+  "dur": 3.044
+ },
+ {
+  "file": "vo/l05.wav",
+  "start": 16.7,
+  "dur": 3.001
+ },
+ {
+  "file": "vo/l06.wav",
+  "start": 20.4,
+  "dur": 3.992
+ },
+ {
+  "file": "vo/l07.wav",
+  "start": 24.7,
+  "dur": 2.65
+ },
+ {
+  "file": "vo/l08.wav",
+  "start": 27.7,
+  "dur": 3.315
+ },
+ {
+  "file": "vo/l09.wav",
+  "start": 31.3,
+  "dur": 3.405
+ },
+ {
+  "file": "vo/l10.wav",
+  "start": 36.0,
+  "dur": 2.161
+ },
+ {
+  "file": "vo/l11.wav",
+  "start": 38.5,
+  "dur": 2.702
+ },
+ {
+  "file": "vo/l12.wav",
+  "start": 41.6,
+  "dur": 4.118
+ },
+ {
+  "file": "vo/l13.wav",
+  "start": 47.6,
+  "dur": 2.441
+ },
+ {
+  "file": "vo/l14.wav",
+  "start": 50.3,
+  "dur": 3.313
+ },
+ {
+  "file": "vo/l15.wav",
+  "start": 53.9,
+  "dur": 1.845
+ }
+]
