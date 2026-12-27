@@ -1,5 +1,6 @@
 // Daily «أجندة اليوم» story (EMULLAX blue identity). Reads today's events from stories-blue/data.json.
 // usage: node weekly-calendar/daily/render_daily.js YYYY-MM-DD   → weekly-calendar/daily/YYYY-MM-DD.png (1080x1920)
+// events come from daily/events/YYYY-MM-DD.json when present (empty [] = no-news story), else stories-blue/data.json
 // exit 0 = rendered, 2 = date not in data.json (calendar needs updating)
 const path=require('path'),fs=require('fs');let chromium;try{({chromium}=require('playwright'))}catch(e){({chromium}=require(require('child_process').execSync('npm root -g').toString().trim()+'/playwright'))}
 const here=__dirname,root=path.resolve(here,'../..'),src=path.join(here,'../stories-blue/data.json'),skill=path.join(root,'.claude/skills/emullax-carousel/assets');
@@ -34,7 +35,8 @@ const MON=['يناير','فبراير','مارس','أبريل','مايو','يو�
 const DAY=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 const iso=process.argv[2]||new Date(Date.now()+3*3600e3).toISOString().slice(0,10);   // Kuwait date by default
 const [Y,M,D]=iso.split('-').map(Number),dt=`${D} ${MON[M-1]}`,dname=DAY[new Date(Date.UTC(Y,M-1,D)).getUTCDay()];
-const data=JSON.parse(fs.readFileSync(src,'utf8'));
+const evFile=path.join(here,'events',iso+'.json');   // per-day override: [[time,cur,title,key?],...] built from WebSearch (data.json stops at early Nov)
+const data=fs.existsSync(evFile)?[{range:String(Y),days:[{dt,ev:JSON.parse(fs.readFileSync(evFile,'utf8'))}]}]:JSON.parse(fs.readFileSync(src,'utf8'));
 const inRange=data.some(s=>s.range.includes(String(Y)));
 const day=data.flatMap(s=>s.days).find(x=>x.dt===dt);
 const lastDay=data[data.length-1].days.slice(-1)[0].dt;
