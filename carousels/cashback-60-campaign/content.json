@@ -1,0 +1,107 @@
+{
+ "brand": "LIQUIDITY GROUP",
+ "handle": "@emullax",
+ "series": "EMULLAX CASHBACK",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "<span style=\"font-size:80px;line-height:1.25;display:block\">تتداول وتدفع سبريد؟<br><span style=\"color:#93F9FF\">ليش ما يرجع لك جزء منه؟</span></span>",
+   "subtitle": "<span class=\"n\" style=\"display:block;font-size:140px;line-height:1.05;color:#93F9FF;text-shadow:0 0 50px rgba(147,249,255,.55);direction:ltr;text-align:right\">60%</span><span class=\"n\" style=\"display:block;font-size:40px;letter-spacing:10px;direction:ltr;margin-bottom:14px\">CASHBACK</span>سجّل تحت وكالة EMULLAX واستفد من كاش باك على تداولاتك المؤهلة.",
+   "swipe": "اعرف كيف"
+  },
+  {
+   "title": "<span class=\"n\" style=\"display:block;direction:ltr;text-align:right;font-size:26px;color:#93F9FF;letter-spacing:4px;margin-bottom:8px\">HOW IT WORKS</span>كيف يشتغل؟",
+   "blocks": [
+    {
+     "type": "lead",
+     "text": "ثلاث خطوات، <em>وحسابك يظل باسمك</em> على Exness."
+    },
+    {
+     "type": "steps",
+     "items": [
+      "سجّل تحت وكالة EMULLAX<br>أو اطلب نقل الشراكة",
+      "تداول على حسابك<br>كالمعتاد",
+      "استلم كاش باك يصل إلى <em>60%</em><br>من عمولات الشريك المؤهلة"
+     ]
+    },
+    {
+     "type": "muted",
+     "text": "الكاش باك يُحسب من عمولة الشريك المؤهلة على تداولاتك، وليس بالضرورة من إجمالي السبريد."
+    }
+   ]
+  },
+  {
+   "title": "<span class=\"n\" style=\"display:block;direction:ltr;text-align:right;font-size:26px;color:#93F9FF;letter-spacing:4px;margin-bottom:8px\">EXNESS PARTNER LEVELS</span>مشاركة إيرادات السبريد",
+   "blocks": [
+    {
+     "type": "lead",
+     "text": "Exness تعطي الشريك نسبة من إيرادات السبريد حسب نوع حساب العميل:"
+    },
+    {
+     "type": "grid",
+     "items": [
+      "<div style=\"display:flex;flex-direction:column;align-items:stretch;text-align:right;width:100%;gap:6px\"><span class=\"n\" style=\"font-size:110px;line-height:1.05;color:#93F9FF;direction:ltr;text-align:right\">37%</span><b style=\"font-size:26px;line-height:1.6\">Standard · Cent<br>Social Standard<br>ST Investment Standard</b></div>",
+      "<div style=\"display:flex;flex-direction:column;align-items:stretch;text-align:right;width:100%;gap:6px\"><span class=\"n\" style=\"font-size:110px;line-height:1.05;color:#57A1EF;direction:ltr;text-align:right\">22%</span><b style=\"font-size:26px;line-height:1.6\">Pro · Social Pro<br>ST Investment Pro<br>PIM Investment Pro</b></div>"
+     ]
+    },
+    {
+     "type": "highlight",
+     "text": "وأنت تسترجع <em>حتى 60%</em> من عمولة الشريك المؤهلة."
+    }
+   ]
+  },
+  {
+   "title": "<span class=\"n\" style=\"display:block;direction:ltr;text-align:right;font-size:26px;color:#93F9FF;letter-spacing:4px;margin-bottom:8px\">COMMISSION BREAKDOWN</span>العمولة الثابتة لكل لوت",
+   "dense": true,
+   "blocks": [
+    {
+     "type": "lead",
+     "text": "عمولة ثابتة لكل لوت على حسابات <em>Zero</em> و<em>Raw Spread</em> فقط:"
+    },
+    {
+     "type": "grid",
+     "items": [
+      "<div style=\"display:flex;flex-direction:column;align-items:stretch;text-align:right;width:100%;gap:6px\"><b class=\"n\" style=\"direction:ltr;text-align:right;font-size:28px;color:#57A1EF\">EURUSD</b><span class=\"n\" style=\"font-size:80px;line-height:1.1;color:#FCFCFC;direction:ltr;text-align:right\">$0.80</span><span style=\"font-size:26px\">عمولة الشريك لكل لوت</span><span style=\"font-size:28px;color:#93F9FF;margin-top:8px\">حصتك 60% = <span class=\"n\" style=\"direction:ltr;unicode-bidi:isolate\">$0.48</span></span></div>",
+      "<div style=\"display:flex;flex-direction:column;align-items:stretch;text-align:right;width:100%;gap:6px\"><b class=\"n\" style=\"direction:ltr;text-align:right;font-size:28px;color:#57A1EF\">XAUUSD</b><span class=\"n\" style=\"font-size:80px;line-height:1.1;color:#FCFCFC;direction:ltr;text-align:right\">$2.77</span><span style=\"font-size:26px\">عمولة الشريك لكل لوت</span><span style=\"font-size:28px;color:#93F9FF;margin-top:8px\">حصتك 60% = <span class=\"n\" style=\"direction:ltr;unicode-bidi:isolate\">$1.66</span></span></div>"
+     ]
+    },
+    {
+     "type": "highlight",
+     "text": "مثال توضيحي: <em>10 لوت</em> ذهب على حساب Zero<br>عمولة الشريك <span class=\"n\" style=\"direction:ltr;unicode-bidi:isolate\">$27.70</span> ← كاش باك 60% = <em><span class=\"n\" style=\"direction:ltr;unicode-bidi:isolate\">$16.62</span></em>"
+    }
+   ]
+  },
+  {
+   "title": "<span class=\"n\" style=\"display:block;direction:ltr;text-align:right;font-size:26px;color:#93F9FF;letter-spacing:4px;margin-bottom:8px\">WHY EMULLAX</span>ليش <span class=\"n\" style=\"direction:ltr;unicode-bidi:isolate\">EMULLAX</span>؟",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      {
+       "title": "كاش باك يصل إلى 60%",
+       "text": "من عمولات الشريك المؤهلة على تداولاتك."
+      },
+      {
+       "title": "حسابك ما يتغيّر",
+       "text": "تتداول على حسابك في Exness كالمعتاد."
+      },
+      {
+       "title": "أرقام واضحة",
+       "text": "النسب والعمولات من بوابة شركاء Exness، بدون أرقام مخفية."
+      },
+      {
+       "title": "بدون وعود أرباح",
+       "text": "الكاش باك يرجّع لك جزء من التكلفة، وما يضمن ربح التداول."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "<span class=\"n\" style=\"direction:ltr;display:block;letter-spacing:4px\">YOUR TRADES.<br>YOUR CASHBACK.</span><span class=\"n\" style=\"display:block;direction:ltr;font-size:96px;color:#93F9FF;text-shadow:0 0 50px rgba(147,249,255,.55);margin-top:10px\">UP TO 60%</span>",
+   "subtitle": "«لا تخلّي ميزة الكاش باك تفوتك.»<br>أرسل كلمة <em>«كاش باك»</em> لمعرفة طريقة التسجيل أو نقل الشراكة.<br><span class=\"n\" style=\"direction:ltr;display:inline-block;font-size:30px;margin-top:14px\">Instagram: @emullax · Telegram: t.me/emullax</span>",
+   "disclaimer": "تنويه: الكاش باك يصل إلى 60% من عمولات الشريك المؤهلة فقط، ويخضع لشروط الأهلية وسياسات Exness. تداول العملات والذهب عالي المخاطر وقد تخسر رأس مالك. ليست نصيحة استثمارية."
+  }
+ ]
+}
