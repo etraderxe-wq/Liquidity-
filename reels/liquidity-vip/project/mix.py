@@ -1,6 +1,6 @@
-# LIQUIDITY VIP — synthesized cinematic score: sub drone, braam hits on each scene, 96bpm pulse build, synced SFX on every text/number reveal.
+# LIQUIDITY VIP — synthesized cinematic score: sub drone, braam hits on each scene, 96bpm pulse build, SFX = isolated originals from brand/sfx only, cued to each reveal.
 import sys, numpy as np, soundfile as sf, subprocess
-sys.path.insert(0, sys.argv[1]); from audio import SFX, filt, st, db, SR
+sys.path.insert(0, sys.argv[1]); from audio import filt, st, db, SR
 DUR = 35.0; N = int(DUR * SR); T = np.arange(N) / SR; R = np.random.RandomState(7)
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def tv(d): return np.arange(int(d * SR)) / SR
@@ -28,31 +28,38 @@ while t < 33.5:
 # high pad under the end card
 q = tv(7); addm(sum(np.sin(2 * np.pi * hz(m) * q) for m in (62, 69, 74, 78)) * np.minimum(1, q / 1.5) * np.minimum(1, (7 - q) / 2) * .03, 28.0)
 mus = filt(mus, 'lowpass', 7000, 2)
-S = SFX(seed=21)
-def put(kind, t, g=1., **kw):
-    x, anc = S.make(kind, **kw); a = int((t - anc) * SR); a0 = max(0, a); b = min(N, a + len(x))
-    if b > a0: fx[a0:b] += x[a0 - a:b - a] * g
-# S1
-put('boom', .1, .55); put('shimmer', .6, .35); put('swoosh-pass', 1.25, .3); put('swoosh-pass', 2.1, .25); put('pop', 3.0, .25)
+# SFX: ONLY the isolated originals in brand/sfx (extracted from the user's reference video). No synthesized SFX.
+LIB = __import__('pathlib').Path(__file__).resolve().parents[3] / 'brand' / 'sfx'
+_cache = {}
+def put(name, t, g=1.):
+    if name not in _cache:
+        x, r = sf.read(LIB / f'{name}.wav', always_2d=True); assert r == 44100
+        idx = np.arange(0, len(x) - 1, 44100 / SR); _cache[name] = np.stack([np.interp(idx, np.arange(len(x)), x[:, c]) for c in range(2)], 1)
+    x = _cache[name]; a = int(t * SR); b = min(N, a + len(x))
+    if b > a: fx[a:b] += x[:b - a] * g
+# S1 — logo + hook
+put('whoosh-low', .05, .8); put('tick', .55, .5); put('tick', .75, .35); put('send-pop', 1.25, .7); put('send-pop', 2.1, .6); put('tap', 2.45, .6)
 # S2 — the 3
-put('riser', 3.4, .45); put('sub-drop', 4.0, .7); put('impact', 4.0, .6); put('shimmer', 4.4, .3); put('whoosh', 4.9, .35); put('swoosh-pass', 6.1, .3)
-# S3 — conditions + flows
-put('reverse-whoosh', 8.75, .4); put('impact', 9.0, .45); put('slide', 9.55, .3)
-for t0 in (9.7, 10.05, 10.45): put('pop', t0, .3)
-put('tick', 10.3, .2); put('swoosh-pass', 10.4, .25); put('pop', 11.3, .35); put('slide', 11.7, .3); put('whoosh', 12.3, .35); put('shimmer', 13.2, .3); put('swoosh-pass', 12.6, .25)
+put('whoosh-low', 3.8, .8); put('thud', 4.0, 1.); put('alert', 4.05, .7); put('roll', 4.4, .4); put('pop-a', 4.9, .8); put('send-pop', 6.1, .6)
+# S3 — conditions, cards, flows
+put('swoosh', 8.7, .7); put('tap', 9.2, .7); put('tap', 9.55, .5)
+for t0, k in ((9.7, 'pop-a'), (10.05, 'pop-b'), (10.45, 'pop-c')): put(k, t0, .75)
+put('send-pop', 10.3, .55); put('check', 10.8, .8); put('thud', 11.3, .7); put('tap', 11.7, .6); put('pop-a', 11.85, .7); put('pop-b', 12.0, .65)
+put('swoosh', 12.3, .55); put('send-pop', 12.6, .55); put('check', 13.25, .8)
 # S4 — 60% counter
-put('riser', 14.3, .5); put('impact', 15.0, .6); put('sub-drop', 15.0, .5)
-for i in range(14): put('tick', 15.2 + i * .1, .12)
-put('impact', 16.6, .45); put('shimmer', 16.7, .4); put('swoosh-pass', 16.7, .25); put('slide', 18.7, .3)
-for i in range(7): put('pop', 19.2 + i * .22, .22)
+put('whoosh-low', 14.8, .8); put('number-change', 15.25, .8)
+for t0 in (15.2, 15.6, 16.0): put('roll', t0, .55)
+put('thud', 16.6, .9); put('alert', 16.62, .5); put('tap', 16.0, .5); put('send-pop', 16.7, .55); put('tap', 18.7, .6); put('send-pop', 19.0, .5)
+for i in range(7): put(('click-b', 'click-c', 'click-d', 'tick')[i % 4], 19.2 + i * .22, .55)
 # S5 — limited time
-put('reverse-whoosh', 21.7, .4); put('boom', 22.0, .5); put('slide', 23.0, .35)
-for i in range(8): put('tick', 23.0 + i * .2, .12)
-put('impact', 24.6, .5); put('glitch', 24.6, .12); put('swoosh-pass', 24.4, .25); put('swoosh-pass', 26.0, .2)
+put('swoosh', 21.75, .7); put('tap', 22.1, .6); put('send-pop', 22.25, .6); put('tap', 22.7, .5)
+for t0 in (23.0, 23.53, 24.06): put('tick', t0, .6)
+put('lock', 24.6, .9); put('send-pop', 24.4, .55); put('click-d', 25.9, .5); put('send-pop', 26.0, .5)
 # S6 — end card
-put('riser', 27.2, .5); put('sub-drop', 28.0, .7); put('impact', 28.0, .6); put('pop', 28.9, .3); put('impact', 29.1, .55); put('shimmer', 29.3, .35)
-put('whoosh', 30.1, .3); put('impact', 31.2, .45); put('shimmer', 31.5, .45)
-mix = st(mus) * db(-15) / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * .25 + fx * db(-12)
+put('whoosh-low', 27.65, .85); put('thud', 28.05, 1.); put('alert', 28.08, .6); put('pop-a', 28.35, .75); put('pop-b', 28.8, .7)
+put('number-change', 29.1, .8); put('thud', 29.12, .8); put('tap', 29.5, .6); put('tap', 30.1, .6); put('send-pop', 30.2, .6); put('check', 30.6, .75)
+put('swoosh', 31.2, .6); put('tick', 31.7, .5); put('tick', 32.0, .5); put('click-d', 32.3, .4)
+mix = st(mus) * db(-15) / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * .25 + fx * db(-9)
 mix *= np.clip((DUR - T) / 1.5, 0, 1)[:, None]
 sf.write('renders/mix_raw.wav', (mix / (np.abs(mix).max() + 1e-9) * .9).astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'renders/mix_raw.wav', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', 'renders/mix.wav'], check=True); print('ok')

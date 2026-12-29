@@ -1,0 +1,128 @@
+[
+ {
+  "file": "click.wav",
+  "use": "نقرة مفتاح/كتابة — ظهور حرف أو كلمة",
+  "dur": 0.045,
+  "source_time": 1.48,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "send-pop.wav",
+  "use": "بوب إرسال — ظهور سطر/فقاعة نص",
+  "dur": 0.12,
+  "source_time": 2.15,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "tap.wav",
+  "use": "نقرة ناعمة — دخول بطاقة أو عنصر",
+  "dur": 0.07,
+  "source_time": 2.98,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "check.wav",
+  "use": "تك ✓ — علامة صح / تأكيد خطوة",
+  "dur": 0.055,
+  "source_time": 6.26,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "whoosh-low.wav",
+  "use": "هبّة منخفضة — تبديل البطاقات/المشهد",
+  "dur": 0.344,
+  "source_time": 14.34,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "pop-a.wav",
+  "use": "بوب — ظهور بطاقة/رقم",
+  "dur": 0.06,
+  "source_time": 17.11,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "pop-b.wav",
+  "use": "بوب أخف — عنصر ثانٍ في تسلسل",
+  "dur": 0.075,
+  "source_time": 16.5,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "pop-c.wav",
+  "use": "بوب مع ذيل — عنصر ثالث",
+  "dur": 0.125,
+  "source_time": 15.96,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "lock.wav",
+  "use": "قفل — عنصر يُقفل/يتعطل",
+  "dur": 0.284,
+  "source_time": 19.89,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "click-b.wav",
+  "use": "نقرة — زر/مؤشر",
+  "dur": 0.11,
+  "source_time": 22.56,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "click-c.wav",
+  "use": "نقرة حادة",
+  "dur": 0.09,
+  "source_time": 22.66,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "alert.wav",
+  "use": "ضربة تحذير نغمية — رقم يتحول أحمر / نقطة مهمة",
+  "dur": 0.414,
+  "source_time": 25.55,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "click-d.wav",
+  "use": "نقرة قصيرة",
+  "dur": 0.095,
+  "source_time": 26.81,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "thud.wav",
+  "use": "دقة منخفضة — تثبيت رقم/بطاقة",
+  "dur": 0.09,
+  "source_time": 27.2,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "number-change.wav",
+  "use": "تغيّر رقم (عداد ينزل/يطلع)",
+  "dur": 0.22,
+  "source_time": 28.35,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "tick.wav",
+  "use": "تك — تحديث عداد",
+  "dur": 0.145,
+  "source_time": 29.56,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "swoosh.wav",
+  "use": "سووش — انتقال/رجوع البطاقات",
+  "dur": 0.619,
+  "source_time": 31.26,
+  "source": "reference video (user upload, Dec 29)"
+ },
+ {
+  "file": "roll.wav",
+  "use": "تدحرج عداد — رقم يعدّ بسرعة",
+  "dur": 0.42,
+  "source_time": 12.58,
+  "source": "reference video (user upload, Dec 29)"
+ }
+]
