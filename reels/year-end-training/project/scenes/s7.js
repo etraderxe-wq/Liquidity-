@@ -1,0 +1,11 @@
+// clear goal: learn → train → review, step by step (three rising candles as stairs).
+import { bg, ar, en, box, candles, CY, INK, LB, BL, MUT, FD } from './lib.js';
+MOTION.scene({ id: 's7', draw(t, lt, ctx) { const { X, at } = ctx; bg(ctx, t); const w = i => ctx.wordTime('l6', i).s; box(X, 60, 340, 960, 860, at(lt, -.2, .2));
+    const S = [['تتعلّم', w(5), 300], ['تتدرّب', w(6), 440], ['تراجع', w(7), 580]], base = 1120, bw = 230, X0 = i => 130 + i * 285;
+    // goal target
+    const g = at(t, w(3) - .05, w(3) + .4, 'expoOut'), end = at(t, w(9), w(9) + .3); X.save(); X.globalAlpha = g; X.translate(230, 520); X.scale(.6 + .4 * g, .6 + .4 * g); [86, 58, 30].forEach((r, i) => { X.beginPath(); X.arc(0, 0, r, 0, 7); X.lineWidth = 9; X.strokeStyle = [BL, LB, CY][i]; X.stroke(); }); X.fillStyle = CY; X.beginPath(); X.arc(0, 0, 12, 0, 7); X.fill(); X.restore(); ar(ctx, 'هدف واضح', 340, 541, 62, { weight: 900, align: 'left', alpha: at(t, w(3), w(3) + .3) });
+    S.forEach(([s, t0, h], i) => { const k = at(t, t0 - .08, t0 + .4, 'expoOut'), x = X0(i), H = h * k; box(X, x, base - h, bw, h, .5 * at(lt, 0, .4), { r: 20, fill: 'rgba(87,161,239,.07)' }); if (k <= 0) return; const gr = X.createLinearGradient(0, base - h, 0, base); gr.addColorStop(0, i === 2 ? CY : LB); gr.addColorStop(1, BL); X.fillStyle = gr; X.fillRect(x + bw / 2 - 4, base - H - 34 * k, 8, 40); X.beginPath(); X.roundRect(x, base - H, bw, H, 20); X.fill();
+      const a = at(t, t0 + .02, t0 + .3); ar(ctx, String(i + 1), x + bw / 2, base - h + 100, 84, { weight: 900, color: '#00051A', alpha: a, dir: 'ltr' }); ar(ctx, s, x + bw / 2, base - h + 182, 62, { weight: 900, color: '#00051A', alpha: a }); });
+    // marker hops up the stairs on «خطوة بخطوة»
+    const m0 = w(8) - .3, seg = [0, 1, 2]; if (t > m0) { const q = Math.min(2, Math.max(0, (t - m0 - .15) / .42)), i = Math.min(1, Math.floor(q)), f = ctx.E.sineInOut(q - i > 1 ? 1 : q - i), x = X0(i) + bw / 2 + 285 * f, top = j => base - S[j][2] - 60, y = top(i) + (top(i + 1) - top(i)) * f - 70 * Math.sin(Math.PI * f); X.save(); X.globalAlpha = at(t, m0, m0 + .15); X.fillStyle = INK; X.beginPath(); X.arc(x, y, 24, 0, 7); X.fill(); X.strokeStyle = CY; X.lineWidth = 7; X.stroke(); X.restore(); }
+  } });

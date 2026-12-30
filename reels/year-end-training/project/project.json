@@ -1,0 +1,132 @@
+{
+ "name": "EMULLAX year-end training reel",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 80,
+ "palette": {
+  "bg": "#00051A",
+  "ink": "#FCFCFC",
+  "acc": "#57A1EF",
+  "clay": "#3977D5",
+  "hi": "#93F9FF",
+  "mut": "#A9B6D3"
+ },
+ "fonts": {
+  "display": "Tajawal",
+  "body": "IBM Plex Sans Arabic",
+  "num": "Inter"
+ },
+ "images": {
+  "logo": "assets/logo.png",
+  "mark": "assets/mark.png"
+ },
+ "extraFonts": [
+  {
+   "family": "Michroma",
+   "file": "assets/michroma.woff2",
+   "weight": "400"
+  }
+ ],
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.25
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "file": "scenes/s1.js",
+   "start": 0,
+   "end": 2.65
+  },
+  {
+   "id": "s2",
+   "file": "scenes/s2.js",
+   "start": 2.65,
+   "end": 8.35,
+   "transition": {
+    "type": "zoom",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s3",
+   "file": "scenes/s3.js",
+   "start": 8.35,
+   "end": 15.35,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s4",
+   "file": "scenes/s4.js",
+   "start": 15.35,
+   "end": 18.35,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s5",
+   "file": "scenes/s5.js",
+   "start": 18.35,
+   "end": 25.85,
+   "transition": {
+    "type": "push",
+    "dur": 0.45,
+    "dir": "up",
+    "ease": "expoInOut"
+   }
+  },
+  {
+   "id": "s6",
+   "file": "scenes/s6.js",
+   "start": 25.85,
+   "end": 32.9,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s7",
+   "file": "scenes/s7.js",
+   "start": 32.9,
+   "end": 39.75,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s8",
+   "file": "scenes/s8.js",
+   "start": 39.75,
+   "end": 43.2,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s9",
+   "file": "scenes/s9.js",
+   "start": 43.2,
+   "end": 47.2,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "subs",
+   "file": "scenes/subs-overlay.js",
+   "start": 0,
+   "end": 47.2,
+   "overlay": true
+  }
+ ]
+}
