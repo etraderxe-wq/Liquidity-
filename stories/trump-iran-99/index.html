@@ -1,0 +1,66 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000}
+.s{width:1080px;height:1920px;position:relative;overflow:hidden;background:#00051A;font-family:'IBM Plex Sans Arabic','Tajawal',sans-serif;color:#FCFCFC}
+.abs{position:absolute}
+.flag{inset:0;background:url(flag_glitch.png) center/cover;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.8) 45%,transparent 68%);filter:saturate(.7) contrast(1.2);mix-blend-mode:screen}
+.shade{inset:0;background:radial-gradient(ellipse 55% 32% at 50% 40%,rgba(120,0,10,.55),rgba(0,0,0,0) 70%),linear-gradient(180deg,rgba(0,5,26,.65) 0%,rgba(0,5,26,.15) 30%,rgba(0,2,10,.6) 58%,#00030F 72%,#000208 100%)}
+.smoke{inset:0;filter:blur(38px);opacity:.55}
+.scan{inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);mix-blend-mode:overlay}
+.vig{inset:0;background:radial-gradient(ellipse 80% 70% at 50% 45%,transparent 55%,rgba(0,0,0,.85))}
+.demon{left:50%;top:-10px;transform:translateX(-50%);width:1040px;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 96%);filter:drop-shadow(0 0 40px rgba(220,0,20,.55)) drop-shadow(0 0 90px rgba(160,0,10,.45))}
+.trump{left:50%;top:400px;transform:translateX(-50%);width:572px;image-rendering:pixelated;filter:drop-shadow(0 0 30px rgba(0,0,0,.9))}
+.hud{font-family:'Michroma';direction:ltr;letter-spacing:3px;color:#93F9FF}
+.br{width:70px;height:70px;border:3px solid rgba(147,249,255,.7)}
+.n99{left:0;right:0;top:1035px;text-align:center;font-family:'Tajawal';font-weight:900;font-size:330px;line-height:1;direction:ltr;color:#C8000F;
+ text-shadow:-7px 0 0 rgba(147,249,255,.55),7px 0 0 rgba(255,0,40,.6),0 0 60px rgba(255,0,20,.75),0 0 140px rgba(200,0,10,.6)}
+.slice{left:0;right:0;top:1035px;height:330px;overflow:hidden;text-align:center;font-family:'Tajawal';font-weight:900;font-size:330px;line-height:1;direction:ltr;color:#FF1A2A}
+h1{left:40px;right:40px;top:1385px;text-align:center;font-family:'Tajawal';font-weight:900;font-size:70px;white-space:nowrap;line-height:1.2;text-shadow:0 0 30px rgba(0,0,0,.9)}
+h1 .dash{color:#C8000F}
+.sub{left:110px;right:110px;top:1500px;text-align:center;font-size:36px;line-height:1.55;color:#D5DCE8}
+.mk{left:0;right:0;top:1640px;text-align:center;font-size:32px;letter-spacing:8px}
+.mk i{color:#E0101E;font-style:normal;padding:0 14px}
+.disc{left:120px;right:120px;top:1712px;text-align:center;font-size:22px;color:#8592A8;line-height:1.5}
+</style></head><body>
+<div class="s" id="story">
+ <div class="abs flag"></div>
+ <canvas class="abs smoke" id="smoke" width="1080" height="1920"></canvas>
+ <div class="abs shade"></div>
+ <!-- symbolic demonic shadow: horned silhouette behind the figure -->
+ <svg class="abs demon" viewBox="0 0 1000 1250">
+  <defs><radialGradient id="dg" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#0A0003"/><stop offset="1" stop-color="#000"/></radialGradient></defs>
+  <path fill="url(#dg)" d="M500 200 C430 200 375 235 350 290 C300 250 240 170 215 40 C200 150 240 250 300 320
+   C292 345 288 372 290 400 L250 380 L300 460 C190 480 80 560 20 760 L0 1250 L1000 1250 L980 760 C920 560 810 480 700 460 L750 380 L710 400
+   C712 372 708 345 700 320 C760 250 800 150 785 40 C760 170 700 250 650 290 C625 235 570 200 500 200 Z"/>
+  <ellipse cx="438" cy="330" rx="26" ry="9" fill="#FF1426" opacity=".85" transform="rotate(16 438 330)"/>
+  <ellipse cx="562" cy="330" rx="26" ry="9" fill="#FF1426" opacity=".85" transform="rotate(-16 562 330)"/>
+ </svg>
+ <img class="abs trump" src="trump_px.png">
+ <!-- intel HUD -->
+ <div class="abs br" style="left:225px;top:470px;border-right:0;border-bottom:0"></div>
+ <div class="abs br" style="right:225px;top:470px;border-left:0;border-bottom:0"></div>
+ <div class="abs br" style="left:225px;top:880px;border-right:0;border-top:0"></div>
+ <div class="abs br" style="right:225px;top:880px;border-left:0;border-top:0"></div>
+ <div class="abs hud" style="left:226px;top:430px;font-size:17px">TARGET&nbsp;LOCK ●</div>
+ <div class="abs hud" style="right:226px;top:430px;font-size:17px;color:#FF3344">REC 00:00:99</div>
+ <div class="abs hud" style="left:70px;top:250px;font-size:18px;line-height:1.9;color:rgba(147,249,255,.85)">EMULLAX&nbsp;//&nbsp;INTEL<br><span style="color:#FF3344">CLASSIFIED</span>&nbsp;·&nbsp;LVL&nbsp;5</div>
+ <img class="abs" src="logo.png" style="right:70px;top:240px;width:210px">
+ <div class="abs hud" style="left:70px;top:930px;font-size:15px;line-height:2;color:rgba(147,249,255,.6);writing-mode:vertical-rl;transform:rotate(180deg)">35.6892°N&nbsp;51.3890°E&nbsp;·&nbsp;SIGINT</div>
+ <div class="abs hud" style="right:70px;top:620px;font-size:15px;color:rgba(255,51,68,.75);writing-mode:vertical-rl">THREAT&nbsp;LEVEL&nbsp;▮▮▮▮▮▮▮▮▮▯</div>
+ <div class="abs n99">99%</div>
+ <div class="abs slice" style="clip-path:inset(120px 0 180px 0);transform:translateX(18px);opacity:.75">99%</div>
+ <div class="abs slice" style="clip-path:inset(232px 0 80px 0);transform:translateX(-14px);color:#93F9FF;opacity:.35">99%</div>
+ <h1 class="abs"><span class="dash">—</span> ترامب يستعد لضرب إيران؟</h1>
+ <p class="abs sub">هل نحن أمام تصعيد عسكري يعيد تسعير الأسواق العالمية؟</p>
+ <div class="abs mk hud" style="color:#FCFCFC">GOLD<i>•</i>OIL<i>•</i>NASDAQ</div>
+ <p class="abs disc">توقع شخصي غير مؤكد، وليس خبراً رسمياً أو احتمالاً مثبتاً إحصائياً.</p>
+ <div class="abs scan"></div>
+ <div class="abs vig"></div>
+</div>
+<script>
+// deterministic drifting smoke
+const c=document.getElementById('smoke'),x=c.getContext('2d');let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+for(let i=0;i<55;i++){const px=r()*1080,py=650+r()*900,rad=80+r()*220,red=r()<.45;const g=x.createRadialGradient(px,py,0,px,py,rad);
+ g.addColorStop(0,red?'rgba(150,10,20,.35)':'rgba(120,130,150,.18)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(px-rad,py-rad,rad*2,rad*2);}
+</script></body></html>
