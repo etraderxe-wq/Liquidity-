@@ -1,0 +1,43 @@
+{
+ "name": "Cashback 60% — cover",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 80,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#00051A",
+  "ink": "#FCFCFC",
+  "acc": "#57A1EF",
+  "clay": "#3977D5",
+  "hi": "#93F9FF",
+  "mut": "#9AA8C0"
+ },
+ "fonts": {
+  "display": "Tajawal",
+  "body": "IBM Plex Sans Arabic",
+  "num": "Inter"
+ },
+ "images": {
+  "logo": "assets/logo.png",
+  "mark": "assets/mark.png"
+ },
+ "extraFonts": [
+  {
+   "family": "Michroma",
+   "file": "assets/michroma.woff2",
+   "weight": "400"
+  }
+ ],
+ "post": {
+  "grain": 0.045,
+  "vignette": 0.45
+ },
+ "scenes": [
+  {
+   "id": "cover",
+   "file": "scenes/cover.js"
+  }
+ ]
+}
