@@ -20,9 +20,9 @@ MOTION.scene({ id: 's3', draw(t, lt, ctx) { const { X, at } = ctx;
     ctx.text(X, 'MY COMMISSION', 540, 870, { family: 'Michroma', size: 30, color: INK, dir: 'ltr', alpha: cc, letterSpacing: 4 }); ctx.text(X, '100%', 540, 930, { family: 'Michroma', size: 26, color: MUT, dir: 'ltr', alpha: cc }); }
   // 60%
   if (rev > .002) { const s = Math.min(1.15, .6 + .4 * rev) * (1 - .32 * split), y = 980 - 190 * split;
-    rays(ctx, X, 540, y - 150, t, .28 * Math.min(1, rev) * (1 - .6 * split), 16, 1200); glow(X, 540, y - 160, 460, 300, '147,249,255', .35 * Math.min(1, rev));
-    X.save(); X.translate(540, y); X.scale(s, s); bigNum(ctx, '60%', 0, 0, 380, Math.min(1, rev), { blur: 90 }); X.restore();
-    word(ctx, X, 'CASHBACK', 540, y + 90 - 30 * split, n60 + .12, t, { size: 56, ls: 22, color: INK, glow: 'rgba(147,249,255,.55)' }); }
+    rays(ctx, X, 540, y - 120, t, .28 * Math.min(1, rev) * (1 - .6 * split), 16, 1200); glow(X, 540, y - 125, 380, 240, '147,249,255', .35 * Math.min(1, rev));
+    X.save(); X.translate(540, y); X.scale(s, s); bigNum(ctx, '60%', 0, 0, 300, Math.min(1, rev), { blur: 90 }); X.restore();
+    word(ctx, X, 'CASHBACK', 540, y + 80 - 30 * split, n60 + .12, t, { size: 56, ls: 22, color: INK, glow: 'rgba(147,249,255,.55)' }); }
   // split bar 60 / 40 (RTL: trader on the right)
   if (split > .002) { const bx = 110, by = 1060, bw = 860, bh = 96; X.save(); X.globalAlpha = split; X.beginPath(); X.roundRect(bx, by, bw, bh, 48); X.fillStyle = 'rgba(3,11,36,.9)'; X.fill(); X.save(); X.clip();
       const w60 = bw * .6 * split; const g = X.createLinearGradient(bx + bw - w60, 0, bx + bw, 0); g.addColorStop(0, '#57A1EF'); g.addColorStop(1, '#93F9FF'); X.fillStyle = g; X.fillRect(bx + bw - w60, by, w60, bh);
