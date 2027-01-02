@@ -13,8 +13,9 @@ body{background:#000}
 .vig{inset:0;background:radial-gradient(ellipse 80% 70% at 50% 45%,transparent 55%,rgba(0,0,0,.85))}
 .trump{left:50%;top:330px;transform:translateX(-50%);width:520px;image-rendering:pixelated;filter:drop-shadow(0 0 34px rgba(0,0,0,.95)) drop-shadow(0 0 60px rgba(200,0,20,.35));
  -webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
-.flag{width:290px;image-rendering:pixelated;filter:drop-shadow(0 0 28px rgba(220,0,20,.55)) saturate(.9) brightness(.9)}
-.fwrap{width:290px;height:174px}
+.flag{width:290px;image-rendering:pixelated;filter:drop-shadow(0 0 22px rgba(220,0,20,.5))}
+.fwrap{width:290px;height:174px;opacity:.38;filter:brightness(.6) saturate(.55) contrast(1.1);-webkit-mask-image:radial-gradient(ellipse 60% 70% at 50% 50%,#000 20%,rgba(0,0,0,.45) 60%,transparent 92%)}
+.fwrap:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,3,14,.75) 0 3px,transparent 3px 9px)}
 .fwrap .g{position:absolute;left:0;top:0;width:290px;image-rendering:pixelated}
 .hud{font-family:'Michroma';direction:ltr;letter-spacing:3px;color:#93F9FF}
 .br{width:64px;height:64px;border:3px solid rgba(147,249,255,.7)}
@@ -50,8 +51,8 @@ h1{left:0;right:0;top:1110px;text-align:center;font-family:'Tajawal';font-weight
   <img class="g" src="flag_iraq.png" style="clip-path:inset(20px 0 136px 0);transform:translateX(18px);opacity:.85">
   <img class="g" src="flag_iraq.png" style="clip-path:inset(132px 0 20px 0);transform:translateX(-14px);filter:hue-rotate(160deg);opacity:.4">
  </div>
- <div class="abs hud flbl" style="left:40px;top:838px;color:#FF3344">IRAN ● HIT</div>
- <div class="abs hud flbl" style="right:40px;top:838px;color:rgba(147,249,255,.85)">IRAQ ● ???</div>
+ <div class="abs hud flbl" style="left:40px;top:838px;color:rgba(255,51,68,.5)">IRAN ● HIT</div>
+ <div class="abs hud flbl" style="right:40px;top:838px;color:rgba(147,249,255,.4)">IRAQ ● ???</div>
 
  <img class="abs trump" src="trump_px.png">
 
